@@ -4,25 +4,25 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Wedding Invitation - Rajaneesh & Niveditha</title>
-<meta name="description" content="Wedding invitation of Rajaneesh & Niveditha on 29th October 2025 at Bantwal. You are cordially invited to join the wedding celebration.">
-<meta name="author" content="Rajaneesh & Niveditha">
+<title>Wedding Invitation - Niveditha & Rajaneesh</title>
+<meta name="description" content="Wedding invitation of Niveditha & Rajaneesh on 29th October 2025 at Bantwal. You are cordially invited to join the wedding celebration.">
+<meta name="author" content="Niveditha & Rajaneesh">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Wedding Invitation – Rajaneesh & Niveditha">
+<meta property="og:title" content="Wedding Invitation – Niveditha & Rajaneesh">
 <meta property="og:description" content="Join us for the wedding celebration on 29th October 2025 at Bantwal. Click to view the full invite.">
-<meta property="og:image" content="https://rajaneesh-weds-niveditha.netlify.app/images/share-preview.png">
+<meta property="og:image" content="https://niveditha-weds-rajaneesh.netlify.app/images/share-preview.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:url" content="https://rajaneesh-weds-niveditha.netlify.app/">
+<meta property="og:url" content="https://niveditha-weds-rajaneesh.netlify.app/">
 <meta property="og:type" content="website">
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Wedding Invitation – Rajaneesh & Niveditha">
+<meta name="twitter:title" content="Wedding Invitation – Niveditha & Rajaneesh">
 <meta name="twitter:description" content="Join us for the wedding celebration on 29th October 2025 at Bantwal.">
-<meta name="twitter:image" content="https://rajaneesh-weds-niveditha.netlify.app/images/share-preview.png">
+<meta name="twitter:image" content="https://niveditha-weds-rajaneesh.netlify.app/images/share-preview.png">
 
 <!-- Bootstrap (working CDN) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -37,249 +37,270 @@
 <link rel="icon" href="images/favicon.ico" type="image/x-icon">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 
-
-  <style>
+<style>
 :root {
-  --text: #6b1e1e;                  /* Deep maroon text - tradition and auspiciousness */
-  --heading: #b8860b;               /* Rich gold for headings and highlights */
-  --muted: #7a4a18;                 /* Warm terracotta for secondary text */
-  --highlight-bg: linear-gradient(45deg, #b8860b, #f0c75e, #b8860b); /* Gold gradient background */
-  --card-bg: #fef6e4;               /* Rich warm ivory background for card content over gradient */
-  --border-gradient: linear-gradient(45deg, #b8860b, #f0c75e, #b8860b); /* Gold gradient border */
-  --fab-gradient: linear-gradient(45deg, #b8860b, #ffd54f, #f0c75e);    /* Gold gradient for floating buttons */
-  --muhurtham-bg: rgba(240, 199, 94, 0.25); /* Light golden accent for muhurtham box */
+  --text: #ffffff;
+  --heading: #FFD700;
+  --accent: #FFD700;
+  --muted: #fff5cc;
+  --card-bg: linear-gradient(135deg, #B8860B, #FFD700);
+  --base-size: 16px;
+  --card-border-width: 6px;
+  --shadow: 0 12px 40px rgba(255,215,0,0.25);
+  --fab-gradient: linear-gradient(90deg, #FFD700, #FFA500);
+
 }
 
 body {
-      /*background: linear-gradient(160deg, #fff6f0, #fff1e5);
-      background-attachment: fixed;
-      background-size: cover;*/
-      font-family: 'Merriweather', serif;
-      color: var(--text);
-      text-align: center;
-      padding: 10px;
-      font-size: clamp(0.9rem, 1vw, 1rem);
-      overflow-x: hidden;
-      line-height: 1.5;
-    }
+  margin: 0;
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--text);
+  background: #2b1e0f;
+  text-align: center;
+  padding: 18px;
+}
 
-    .book {
-      width: 100%;
-      max-width: 750px;
-      height: 95vh;
-      margin: auto;
-      perspective: 2000px;
-      position: relative;
-    }
+.book {
+  width: 100%;
+  max-width: 750px;
+  height: 95vh;
+  margin: auto;
+  perspective: 2000px;
+  position: relative;
+  padding: 12px; /* space for border */
+  box-sizing: border-box;
+}
 
-    .page {
-      width: 100%;
-      height: 100%;
-      position: absolute;
-      top: 0;
-      left: 0;
-      backface-visibility: hidden;
-      transition: transform 1s ease;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 10px;
-    }
+.page {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  backface-visibility: hidden;
+  transition: transform 1s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 
-    .page.front { transform: rotateY(0deg); z-index: 2; }
-    .page.back { transform: rotateY(-180deg); z-index: 1; }
-    .book.flipped .front { transform: rotateY(180deg); }
-    .book.flipped .back { transform: rotateY(0deg); z-index: 3; }
+.page.front { transform: rotateY(0deg); z-index: 2; }
+.page.back { transform: rotateY(-180deg); z-index: 1; }
+.book.flipped .front { transform: rotateY(180deg); }
+.book.flipped .back { transform: rotateY(0deg); z-index: 3; }
 
-    .invite-card {
-      width: 100%;
-      /*margin: 10px;*/
-      padding: 20px 15px;
-      border: 10px double transparent;
-      border-image: var(--border-gradient) 1;
-      border-radius: 20px;
-      box-shadow: 0 8px 25px rgba(0,0,0,0.25);
-      position: relative;
-      animation: zoomIn 1.2s ease-in-out;
-      overflow-y: auto;
-      max-height: 90vh;
-      background: var(--card-bg);
-      background-image: url('https://static.vecteezy.com/system/resources/previews/004/824/859/non_2x/south-indian-wedding-invitation-background-vector.jpg');
-      background-repeat: repeat;
-      background-size: contain;
-      background-position: center;
-      background-blend-mode: overlay;
-    }
+.invite-card {
+  width: 100%;
+  height: 100%;
+  border: var(--card-border-width) double var(--accent); /* golden double border */
+  border-radius: 22px;
+  box-shadow: var(--shadow); /* same as index.html */
+  background: var(--card-bg);
+  padding: 20px; /* inner padding for content */
+  overflow-y: auto;
+}
 
-    .corner {
-      position: absolute;
-      width: 30px;
-      height: 30px;
-      background: url('corner.svg') no-repeat center center;
-      background-size: contain;
-    }
-    .corner.tl { top: 6px; left: 6px; }
-    .corner.tr { top: 6px; right: 6px; transform: scaleX(-1); }
-    .corner.bl { bottom: 6px; left: 6px; transform: scaleY(-1); }
-    .corner.br { bottom: 6px; right: 6px; transform: scale(-1,-1); }
+.ganesha, .mahamaya {
+  width: 4.5rem;
+  filter: drop-shadow(0 0 4px #d4af37);
 
-    .ganesha, .mahamaya {
-      width: 4.5rem;
-      filter: drop-shadow(0 0 4px #d4af37);
-    }
+}
 
-    .txt_god {
-      margin-top: 0.4rem;
-      font-size: 0.7rem !important;
-      color: var(--text);
-      animation: fadeIn 1.7s ease-in forwards;
-    }
+.txt_god {
+  margin-top: 0.4rem;
+  font-size: 0.7rem !important;
+  color: var(--text);
+  animation: fadeIn 1.7s ease-in forwards;
+}
 
+h3, h4, h5 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: var(--heading);
+  letter-spacing: 0.5px;
 
-    h3, h4, h5 {
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 700;
-      color: var(--heading);
-      letter-spacing: 0.5px;
-    }
+   background: linear-gradient(#FFF700, #FFF700, #FFF700); 
+   background-clip: text; 
+  -webkit-background-clip: text; 
+  -webkit-text-fill-color: transparent; 
+  text-shadow: 0 0 6px rgba(255, 223, 0, 0.5); 
 
-    .highlight-name {
-      font-family: 'Montserrat', sans-serif;
-      font-size: clamp(1.5rem, 2.5vw, 2.2rem);
-      font-weight: 700;
-      background: var(--heading);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      margin-bottom: 6px;
-    }
+}
 
-    .event-detail {
-      font-weight: bold;
-      margin: 10px 0;
-      font-size: clamp(1rem, 1.3vw, 1.1rem);
-      color: var(--muted);
-    }
+/* Gods row */
+.god-row { display:flex; gap:12px; align-items:center; justify-content:center; flex-wrap:wrap; margin-bottom:6px; }
+.ganesha {
+  width:4.8rem;
+  margin-top:8px;
+  filter: drop-shadow(0 0 8px rgba(255,215,0,0.25));
+  border-radius: 100% !important;
+}
 
-    .venue {
-      /*color: var(--heading);*/
-      font-size: 1.3rem;
-    
-    }
+.highlight-name,.txt-comp { 
+  font-size: clamp(1.5rem, 3.8vw, 2rem); 
+  margin: 10px 0 16px; 
+  background: linear-gradient(90deg, #FFF700, #FFD700, #FFA500); 
+  background-clip: text; 
+  -webkit-background-clip: text; 
+  -webkit-text-fill-color: transparent; 
+  animation: shimmer 2s infinite linear; 
+  text-shadow: 0 0 6px rgba(255, 223, 0, 0.5); 
 
-    .muhurtham {
-      border: 2px solid #d4af37;
-      border-radius: 8px;
-      display: inline-block;
-      padding: 8px 16px;
-      background: var(--muhurtham-bg);
-      font-weight: 700;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
+}
 
-    .footer-note {
-      margin-top: 15px;
-      font-style: italic;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
+@keyframes shimmer { 
+  0%{ 
+    background-position: -200px 0; 
+  } 
+  100%{ 
+    background-position: 200px 0; 
+  } 
+}
 
-    .designed {
-      font-size: 0.8rem;
-      color: #b7ab8f;
-    
-    }
+.venue { font-size: 1.3rem; }
 
-    ul.list-unstyled li { font-size: 0.95rem; margin: 4px 0; }
+.muhurtham, 
+.complements {
+  display: inline-block;
+  padding: 6px 16px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--heading);
+  letter-spacing: 0.5px;
+   background: linear-gradient(#FFF700, #FFF700, #FFF700); 
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 6px rgba(255, 223, 0, 0.5); 
+  border-top: 1px solid #FFF700;
+  border-bottom: 1px solid #FFF700;
+  text-align: center;
+}
 
-    @keyframes zoomIn {
-      from {opacity:0; transform:scale(0.9);}
-      to {opacity:1; transform:scale(1);}
-    }
+.footer-note {
+  margin-top: 15px;
+  font-style: italic;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
 
-    /* Floating Buttons */
-    .fab {
-      position: fixed;
-      bottom: 20%;
-      right: 5px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      z-index: 1000;
-    }
+.designed {
+  font-size: 0.8rem;
+  color: #b7ab8f;
+}
 
-    .fab a, .fab button {
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      background: var(--fab-gradient);
-      color: var(--text);
-      font-size: 20px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border: none;
-      box-shadow: 0 3px 10px rgba(0,0,0,0.3);
-      cursor: pointer;
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
-    }
-    .fab a:hover, .fab button:hover {
-      transform: scale(1.08);
-      box-shadow: 0 6px 14px rgba(0,0,0,0.4);
-    }
+ul.list-unstyled li { font-size: 0.95rem; margin: 4px 0; }
 
-    footer {
-      margin-top: 12px;
-      padding: 8px;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
+@keyframes zoomIn {
+  from {opacity:0; transform:scale(0.9);}
+  to {opacity:1; transform:scale(1);}
+}
 
-    @media (max-width: 576px){
-      .fab a, .fab button { width: 36px; height: 36px; font-size: 18px; }
-      .fab { gap: 8px; }
-    }
-  </style>
+/* Floating Buttons */
+.fab {
+  position: fixed;
+  bottom: 20%;
+  right: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 1000;
+}
+
+.fab a, .fab button {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--fab-gradient);
+  color: var(--text);
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.fab a:hover, .fab button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.4);
+}
+
+footer {
+  margin-top: 12px;
+  padding: 8px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+@media (max-width: 576px){
+  .fab a, .fab button { width: 36px; height: 36px; font-size: 18px; }
+  .fab { gap: 8px; }
+}
+
+.invitation-intro {                                                                                                                                       
+  font-size: clamp(.95rem, 1.4vw, 1.15rem);
+  color: var(--muted);
+  margin-bottom: 10px;
+  font-weight:700;
+}
+/* Main event details: names, ceremony info */
+.event-detail {
+  font-weight: bold;
+  margin: 10px 0;
+  font-size: clamp(1rem, 1.3vw, 1.1rem);
+  /*color: var(--accent);*/          /* golden, festive highlight */
+  letter-spacing: 0.5px;         /* subtle lift */
+}
+
+/* Supporting family lineage / ancestry details */
+.lineage {
+  font-weight: normal;
+  font-style: italic;
+  margin: 2px 0;
+  font-size: clamp(0.9rem, 1vw, 1rem);
+  color: var(--muted);           /* softer, elegant secondary text */
+  padding-left: 10px;            /* optional: slight indent for hierarchy */
+}
+
+</style>
 </head>
 <body>
   <div class="book" id="book">
     <!-- Invitation Page -->
     <div class="page front">
       <div class="invite-card">
-        <span class="corner tl"></span>
-        <span class="corner tr"></span>
-        <span class="corner bl"></span>
-        <span class="corner br"></span>
         
         <div>
-          <a href="https://www.mgmtemple.com/">
-          <img src="images/img_ganapathi.png" class="ganesha" alt="Golden illustration of Lord ganapathi blessing the occasion">
-          <img src="images/img_mahamaya.png" class="mahamaya" alt="Golden illustration of Lord mahamaya blessing the occasion">
-          </a>
+          <img src="images/img_ganesha.png" alt="Lord Ganesha" class="ganesha rounded">
           <p class="txt_god">|| Sri Kuladevatha Prasanna ||</p>
         </div>
-        <h5>Smt. Vijayasree & Sri Madhava Bhat, Bengadabailu</h5>
-        <h5>&</h5>
         <h5>Sri K. Narayana Bhandarkar, Puttur</h5>
+        <h5>&</h5>
+        <h5>Smt. Vijayasree & Sri Madhava Bhat, Bengadabailu</h5>
 
-        <p class="fw-bold mt-3">Solicit your gracious presence and blessing with family & friends on the auspicious occasion of the wedding ceremony of</p>
+        <p class="fw-bold mt-3 invitation-intro">Solicit your gracious presence and blessing with family & friends on the auspicious occasion of the wedding ceremony of</p>
         
-        <h3 class="highlight-name">Chi. Rajaneesh</h3>
-        <p class="mb-0">( Elder S/o Smt. Ravikala & Vedamurthy Sri. Venkataramana Bhat, Harikhandige </p>
-        <p class="mb-0">Grand S/o Late Smt. Rukmini & Late Srinivas Bhat, Harikhandige</p>
-        <p class="mb-0">Grand S/o Smt. Malini & Late Venkatesha Nayak, Mumbai )</p>
-
-        
-        <h4 class="my-3">With</h4>
         <h3 class="highlight-name">Chi. Sou. Niveditha <span class="fs-5">(Rukmini)</span></h3>
-        <p class="mb-0">( D/o Smt. Nanditha (Mala) & Sri. K. Namadeva Bhandarkar, Jakribettu, Bantwal</p>
-        <p class="mb-0">Grand D/o Late Smt. Dhanalaxmi & Sri. K. Narayana Bhandarkar, Puttur</p>
-        <p class="mb-0">Grand D/o Smt. Kasturi & Late J. Ganapathy Shenoy, Jakribettu, Bantwal )</p>
+        <p class="mb-0 lineage">( D/o Smt. Nanditha (Mala) & Sri. K. Namadeva Bhandarkar, Jakribettu, Bantwal</p>
+        <p class="mb-0 lineage">Grand D/o Late Smt. Dhanalaxmi & Sri. K. Narayana Bhandarkar, Puttur</p>
+        <p class="mb-0 lineage">Grand D/o Smt. Kasturi & Late J. Ganapathy Shenoy, Jakribettu, Bantwal )</p>
 
-        <div class="event-detail">On Wednesday, 29th October 2025</div>
-        <address class="event-detail">at "Shree Thirumala Venkataramana Swamy Kalyana Mantapa" <br> Bantwal-574211 </address>
+        <h4 class="my-3">With</h4>
+
+        <h3 class="highlight-name">Chi. Rajaneesh</h3>
+        <p class="mb-0 lineage">( Elder S/o Smt. Ravikala & Vedamurthy Sri. Venkataramana Bhat, Harikhandige </p>
+        <p class="mb-0 lineage">Grand S/o Late Smt. Rukmini & Late Srinivas Bhat, Harikhandige</p>
+        <p class="mb-0 lineage">Grand S/o Smt. Malini & Late Venkatesha Nayak, Mumbai )</p>
+        
+        <div class="event-detail mb-0">On Wednesday, 29th October 2025</div>
+        <address class="event-detail mt-0">at "Shree Thirumala Venkataramana Swamy Kalyana Mantapa" <br> Bantwal-574211 </address>
         
         <div class="my-3"><span class="muhurtham">Muhurtham: 12.14 PM (Abhijith Lagnam)</span></div>
+        
         <!-- QR Code for venue -->
         <div class="text-center my-3">
           <div id="venueQR"></div>
@@ -292,45 +313,22 @@ body {
 
     <!-- Compliments Page -->
     <div class="page back">
-      <div class="invite-card">
-        <span class="corner tl"></span>
-        <span class="corner tr"></span>
-        <span class="corner bl"></span>
-        <span class="corner br"></span>
-        <div>
-          <a href="https://www.mgmtemple.com/">
-          <img src="images/img_ganapathi.png" class="ganesha" style="width: 3.5rem;" alt="Golden illustration of Lord ganapathi blessing the occasion">
-          <img src="images/img_mahamaya.png" class="mahamaya" style="width: 3.5rem;" alt="Golden illustration of Lord mahamaya blessing the occasion">
-          </a>
-          <p class="txt_god">|| Sri Kuladevatha Prasanna ||</p>
-        </div>
-        <div class="mb-2">
-          <p> We Cordially invite you to the </br><span class="fs-5 fw-bold">Wedding Reception</span><br/>of<br/><span class="fw-bold fs-6" style="color: var(--heading); letter-spacing: 1px;"> Chi. Rajaneesh </span><br/> & <br/><span class="fw-bold fs-6" style="color: var(--heading); letter-spacing: 1px;"> Chi. Sou. Niveditha </span>(Rukmini)</p>
-</p>
-        </div>
-
-        <div>
-          <p class="fw-bold">On Thursday 30th Oct 2025 <br>at 11.30 a.m. onwards,<br/>followed by Lunch</p> 
-          <p class="fw-bold mb-0" style="font-size: 1rem;"><span  class="mb-4 fs-6 px-2" style="letter-spacing: 2px; font-weight: bold; color: #fff;background: var(--heading);"> Venue </span><br/>"Sri Sukrateendra Sabha Bhavana"<br/></p>
-          <p class="mb-0">Sri Lakshmi Venkataramana Temple</p>
-          <p class="fs-6 fw-bold">Harikhandige-576 124</p>
-        </div>
-        
-      <div class="text-center d-flex flex-column justify-content-center align-items-center">
-        <p class="fw-bold mb-2 fs-6 text-white" style="background: var(--heading); font-size: 0.9rem; width: 84%;">With Best Compliments From</p>
-        <ul class="list-unstyled">
-          <li class="mb-3">Smt. Ravikala & Sri Vedamurthy Venkataramana Bhat <br/>Archak & Purohith, Harikhandige</li>
-          <li class="mb-2">Smt. Shashikala Krishna Bhat & Family</li>
-          <li class="mb-2">Sri Hrishikesh Bhat</li>
+      <div class="invite-card d-flex justify-content-center align-items-center">
+        <div class="text-center d-flex flex-column justify-content-center align-items-center mt-4">
+          <p class="fw-bold mb-4 fs-6 text-white complements">With Best Compliments From</p>
+          <ul class="list-unstyled">
+          <li>K. Narasimha Bhandarkar & Brother's family, Puttur</li>
+          <li>J. Nagesh Shenoy & family, Jakribettu, Bantwal</li>
+          <li>H. Prakash Prabhu & family, Murudeshwara</li>
+          <li>J. Govinad Shenoy & family, Jakribettu, Bantwal</li>
+          <li>J. Yogish Shenoy & Brother's family, Jakribettu, Bantwal</li>
+          <li>J. Anil Shenoy & Brother's family, Bangalore</li>
+          <li>Venkatesha Nayak & family, Harikhandige</li>
+          <li>P. Ullas Shenoy & family, Udupi</li>
+          <li>K. Karthik Bhandarkar, Jakribettu, Bantwal</li>
         </ul>
-      </div>
-      <!-- QR Code for venue -->
-        <div class="text-center my-3">
-          <div id="receptionQR"></div>
-          <p class="mt-1" style="font-size:0.85rem; color:var(--muted);">📍 Scan | Touch for Directions</p>
         </div>
 
-        <div class="footer-note">Presents in blessings only 🙏</div>
       </div>
     </div>
 
@@ -338,17 +336,12 @@ body {
 
   <!-- Floating Buttons -->
   <div class="fab">
-    
-    <a href="https://maps.google.com/?q=Shree+Lakshmi+Venkataramana+Temple,+Harikhandige" target="_blank" aria-label="Open venue in Google Maps">
+    <a href="https://maps.google.com/?q=Shree+Thirumala+Venkataramana+Swamy+Kalyana+Mantapa,+Bantwal" target="_blank" aria-label="Open venue in Google Maps">
       <i class="bi bi-geo-alt-fill"></i>
     </a>
 
-    <!--a href="https://wa.me/?text=Join%20us%20to%20celebrate%20the%20wedding%20of%20Rajaneesh%20%26%20Niveditha%20on%2029th%20October%202025.%20Venue:%20Shree%20Thirumala%20Venkataramana%20Swamy%20Kalyana%20Mantapa,%20Bantwal.%20Invitation:%20https%3A%2F%2Frajaneesh-niveditha-wedding-invite.netlify.app%2F" target="_blank" aria-label="Share invitation on WhatsApp">
-    <i class="bi bi-whatsapp"></i>
-    </a -->
-
     <a href="https://wa.me/?text=💍%20Join%20us%20to%20celebrate%20the%20wedding%20of%20Rajaneesh%20%26%20Niveditha%20on%2029th%20October%202025.%0A%0A📍%20Venue:%20Shree%20Thirumala%20Venkataramana%20Swamy%20Kalyana%20Mantapa%2C%20Bantwal.%0A%0A✨%20Invitation:%20https%3A%2F%2Frajaneesh-weds-niveditha.netlify.app%2F%0A%0A🙏%20Your%20presence%20and%20blessings%20are%20most%20welcome."
-   target="_blank" aria-label="Share wedding invitation on WhatsApp">
+      target="_blank" aria-label="Share wedding invitation on WhatsApp">
       <i class="bi bi-whatsapp"></i>
     </a>
 
@@ -360,11 +353,11 @@ body {
     </a>
   </div>
 
-  <footer>
-    <!-- Countdown -->
-    <span>Day's Left: </span>
-    <span id="countdown" class="fw-bold my-2" style="color:var(--muted);"></span>
-    <p class="designed"><!--span id="year"></span --> Best complements from: K. Namadeva Bhandarkar & family</p>
+<!-- Footer -->
+  <footer class="site-footer">
+    <div class="mb-3 mt-0">Day's Left: <span id="countdown" class="fw-bold"></span></div>
+    <p style="font-size: 14px !important;" class="txt-comp my-0 pb-0">Best complements from: K. Karthik Bhandarkar</p>
+    <p style="font-size: 0.8rem !important; opacity: 0.6;" class="txt-comp my-0 p-0">Designed By: K. Namadeva Bhandarkar</p>
   </footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
@@ -382,64 +375,48 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Check query parameter to show reception page
+  // Check query parameter to show reception page initially
   const params = new URLSearchParams(window.location.search);
-  const view = params.get("view");
-  if(view === "reception") {
+  if(params.get("view") === "reception") {
     book.classList.add("flipped");
-  } else {
-    book.classList.remove("flipped");
   }
 
-  // Countdown
-  const countdownEl = document.getElementById('countdown');
-  function updateCountdown(){
-    const targetDate = new Date("October 29, 2025 12:14:00").getTime();
-    const now = new Date().getTime();
-    const diff = targetDate - now;
-    if(diff <= 0) {
-      countdownEl.textContent = "💍 Today is the big day!";
-      return;
-    }
-    const days = Math.floor(diff / (1000*60*60*24));
-    const hours = Math.floor((diff % (1000*60*60*24)) / (1000*60*60));
-    const mins = Math.floor((diff % (1000*60*60)) / (1000*60));
-    countdownEl.textContent = `⏳ ${days} days, ${hours} hrs, ${mins} mins left`;
-  }
-  updateCountdown();
-  setInterval(updateCountdown, 60000);
-
-  // Adjust back height to match front
+// Countdown
+      const countdownEl = document.getElementById('countdown');
+      function updateCountdown(){
+        const targetDate = new Date("October 29, 2025 12:14:00").getTime();
+        const now = new Date().getTime();
+        const diff = targetDate - now;
+        if(diff<=0){ countdownEl.textContent="💍 Today is the big day!"; return; }
+        const days=Math.floor(diff/(1000*60*60*24));
+        const hours=Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+        const mins=Math.floor((diff%(1000*60*60))/(1000*60));
+        countdownEl.textContent=`⏳ ${days} days, ${hours} hrs, ${mins} mins left`;
+      }
+      updateCountdown(); setInterval(updateCountdown,60000);
+    // Adjust back page height to match front
   function adjustBackHeight() {
     const frontHeight = document.querySelector('.page.front .invite-card').offsetHeight;
-    complimentsCard.style.height = frontHeight + "px";
+    if(complimentsCard) complimentsCard.style.height = frontHeight + "px";
   }
   adjustBackHeight();
   window.addEventListener('resize', adjustBackHeight);
-
-  // Auto year
-  const yearEl = document.getElementById('year');
-  if(yearEl) yearEl.textContent = new Date().getFullYear();
-
-  // Determine QR size based on screen width
+  // QR Code function
   function getQRSize() {
     if(window.innerWidth >= 1024) return 220;
     if(window.innerWidth >= 768) return 180;
-    return 130; // mobile
+    return 130;
   }
 
-  // Function to create clickable QR code
   function createClickableQR(containerId, addressText) {
     const container = document.getElementById(containerId);
-    if(container && addressText) {
+    if(container && addressText){
       const mapsURL = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(addressText);
-      container.innerHTML = ""; // Clear previous
-
+      container.innerHTML = "";
       const link = document.createElement('a');
       link.href = mapsURL;
-      link.target = "_blank"; // open in new tab/window
+      link.target = "_blank";
       container.appendChild(link);
-
       const qrDiv = document.createElement('div');
       link.appendChild(qrDiv);
 
@@ -458,9 +435,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const frontAddress = document.querySelector('address.event-detail')?.textContent.trim();
   if(frontAddress) createClickableQR('venueQR', frontAddress);
 
-  const receptionAddress = `Sri Lakshmi Venkataramana Temple, Harikhandige-576124`;
-  createClickableQR('receptionQR', receptionAddress);
 });
+
 </script>
 </body>
 </html>
